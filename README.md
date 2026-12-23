@@ -12,6 +12,7 @@ The application supports CRUD operations: Create, Read, Update, and Delete profi
 - Postman
 
 ## Project Structure
+
 ```text
 portfolio-management/
 ├── controllers/
@@ -22,8 +23,19 @@ portfolio-management/
 │   └── profileRoutes.js
 ├── middleware/
 │   └── validateProfile.js
+├── screenshots/
+│   ├── 0111.png
+│   ├── 0222.png
+│   ├── 0333.png
+│   ├── 0444.png
+│   ├── 0555.png
+│   ├── 0666.png
+│   ├── 0777.png
+│   ├── 0888.png
+│   └── 0999.png
 ├── app.js
 ├── package.json
+├── package-lock.json
 └── README.md
 ```
 
@@ -66,3 +78,34 @@ The application uses centralized error-handling middleware.
 
 ## Testing
 All API endpoints are tested using Postman, including successful requests and error cases.
+
+## Screenshots
+
+This section contains screenshots demonstrating the functionality of the Personal Portfolio Management System API.
+
+### 1. Get All Profiles
+![Get All Profiles](screenshots/0111.png)
+
+### 2. Get Profile by ID
+![Get Profile by ID](screenshots/0222.png)
+
+### 3. Create a New Profile
+![Create Profile](screenshots/0333.png)
+
+### 4. Update Profile
+![Update Profile](screenshots/0444.png)
+
+### 5. Delete Profile
+![Delete Profile](screenshots/0555.png)
+
+### 6. Invalid Email Validation
+![Invalid Email](screenshots/0666.png)
+
+### 7. Missing Required Fields
+![Missing Required Fields](screenshots/0777.png)
+
+### 8. Profile Not Found
+![Profile Not Found](screenshots/0888.png)
+
+### 9. Unknown Route
+![Unknown Route](screenshots/0999.png)
